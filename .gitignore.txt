@@ -1,0 +1,10 @@
+# Angular
+node_modules/
+
+# .NET
+bin/
+obj/
+
+# VS
+.vs/
+*.user
